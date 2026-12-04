@@ -23,7 +23,7 @@ KODRA พัฒนาต่อยอดจากโปรเจกต์โอ�
 ## คู่มือ
 
 **ใหม่**
-- [มีอะไรใหม่ (2026-11-23)](whats-new.md)
+- [มีอะไรใหม่ (2026-12-04)](whats-new.md)
 
 **เริ่มต้น**
 - [เริ่มต้นใช้งาน](getting-started.md) — เข้าสู่ระบบ, ใส่ API key, สร้างแอปแรก, โหมดแชต
@@ -39,6 +39,8 @@ KODRA พัฒนาต่อยอดจากโปรเจกต์โอ�
 
 **ฟีเจอร์**
 - [ค่าใช้จ่าย AI และ Smart routing](guides/spend-and-routing.md)
+- [Kimi Code (ใช้แพ็กเกจ Kimi แทน API key)](guides/kimi-code.md)
+- [เผยแพร่แอป Next.js (เวอร์ชันเว็บ)](guides/publish-nextjs.md)
 - [แบรนด์และการออกแบบ (Brand Studio, บล็อก, โหมดออกแบบ)](guides/brand-and-design.md)
 - [ตรวจคุณภาพและทดสอบแอป](guides/quality-checks.md)
 - [งานตามกำหนดเวลา (Routines)](guides/routines.md)

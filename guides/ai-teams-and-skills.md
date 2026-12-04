@@ -36,7 +36,7 @@ KODRA จะวางแผนแบ่งงานเป็นงานย่�
 
 ข้อจำกัด:
 - ถ้าปิดฟีเจอร์ไว้ จะเห็น "AI teams are turned off" → กด **Turn on in Settings**
-- ทีมต้องใช้โมเดลที่ KODRA เรียกได้โดยตรง (ใช้กับแชต Claude Code ไม่ได้) จะเห็นปุ่ม **Change model**
+- ทีมต้องใช้โมเดลที่ KODRA เรียกได้โดยตรง (ใช้กับแชต Claude Code และ Kimi Code ไม่ได้) จะเห็นปุ่ม **Change model**
 - ทีม AI เรียกโมเดลหลายครั้งพร้อมกัน ค่าใช้จ่ายจึงสูงกว่าการทำงานคนเดียว
 
 ## สกิล (Skills)
@@ -49,6 +49,12 @@ KODRA จะวางแผนแบ่งงานเป็นงานย่�
   เช่น landing-page, responsive-layout, accessibility-audit, seo-metadata,
   forms-validation, crud-dashboard, ecommerce-checkout, thai-localization,
   performance-web-vitals, qa-smoke-tests
+- **สกิลออกแบบ:** ui-ux-pro-max (เลือกสไตล์ สี ฟอนต์ไทยตามธุรกิจ), visual-design-craft,
+  interface-craft (ค่าละเอียดของ layout ตัวอักษร สี animation และการเข้าถึง),
+  taste-direction หรือ hallmark-design (หน้าเว็บที่ดูออกแบบจริง ไม่เหมือน AI ทำ — AI เลือกใช้ชุดเดียวต่อเว็บ),
+  design-md (สรุประบบดีไซน์ลง DESIGN.md) และ stitch-design (ใช้ได้เมื่อเชื่อม Google Stitch MCP ใน
+  **Settings → Plugins**: URL `https://stitch.googleapis.com/mcp` และ header `X-Goog-Api-Key` เป็น API key จาก stitch.withgoogle.com)
+  สั่งได้ตรง ๆ เช่น *"ออกแบบหน้าแรกตาม hallmark-design"*
 
 ### จัดการสกิล
 
@@ -75,12 +81,15 @@ Waiting, Done, Failed), stop one agent with **Stop** or all with **Stop team**;
 send a message to resume a paused team. Settings → Experiments → AI team:
 **Use AI teams for bigger requests** (on), **Agents working at once** (3; lower
 it if you hit rate limits), **Install skills automatically** (on). Teams need a
-model KODRA calls directly (not Claude Code chats) and use more API credits.
+model KODRA calls directly (not Claude Code or Kimi Code chats) and use more API credits.
 
 **Skills** are task guides the AI loads while working. Built-in skills cover
 auth, email verification, password reset, design system/patterns, local Postgres
 and publishing; more come from the
 [ko-system/kodra-skills](https://github.com/ko-system/kodra-skills) catalog.
+Design skills include ui-ux-pro-max, visual-design-craft, interface-craft,
+taste-direction or hallmark-design (one per site), design-md and stitch-design
+(needs the Google Stitch MCP server added in **Settings → Plugins**).
 Manage them on the **Skills** page (**Installed** / **Catalog** tabs). Skill
 scripts ask for approval on first run; they can read and write your app's files
 but cannot use the internet or run commands.

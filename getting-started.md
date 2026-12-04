@@ -38,6 +38,7 @@ KODRA ไม่มีโควตา AI ให้ฟรี คุณต้อง
 > ถ้ามีแพ็กเกจ ChatGPT หรือ Claude อยู่แล้ว ในเมนูเลือกโมเดลมีหัวข้อ **Subscription**
 > ให้เชื่อม **ChatGPT subscription** ได้ ส่วน **Claude Code subscription** ยังเป็นฟีเจอร์ทดลอง
 > ต้องเปิดที่ **Settings → Experiments** ก่อน และต้องมี Claude Code CLI ในเครื่อง
+> มีแพ็กเกจ **Kimi Code** ใช้ได้ทั้ง Desktop และเวอร์ชันเว็บ — ดู [Kimi Code](guides/kimi-code.md)
 
 ## 3. สร้างแอปแรก
 
