@@ -49,7 +49,7 @@ KODRA จะวางแผนแบ่งงานเป็นงานย่�
   เช่น landing-page, responsive-layout, accessibility-audit, seo-metadata,
   forms-validation, crud-dashboard, ecommerce-checkout, thai-localization,
   performance-web-vitals, qa-smoke-tests
-- **สกิลออกแบบ:** ui-ux-pro-max (เลือกสไตล์ สี ฟอนต์ไทยตามธุรกิจ), visual-design-craft,
+- **สกิลออกแบบ:** ui-ux-pro-max (เลือกสไตล์และโทนสีตามประเภทธุรกิจ), visual-design-craft,
   interface-craft (ค่าละเอียดของ layout ตัวอักษร สี animation และการเข้าถึง),
   taste-direction หรือ hallmark-design (หน้าเว็บที่ดูออกแบบจริง ไม่เหมือน AI ทำ — AI เลือกใช้ชุดเดียวต่อเว็บ),
   design-md (สรุประบบดีไซน์ลง DESIGN.md) และ stitch-design (ใช้ได้เมื่อเชื่อม Google Stitch MCP ใน
